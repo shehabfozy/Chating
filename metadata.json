@@ -1,0 +1,6 @@
+{
+  "name": "CommLink LAN",
+  "description": "تطبيق دردشة محلية نصية، صوتية وفيديو يعمل بالكامل دون الحاجة للإنترنت عبر شبكة الـ Wi-Fi المحلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
